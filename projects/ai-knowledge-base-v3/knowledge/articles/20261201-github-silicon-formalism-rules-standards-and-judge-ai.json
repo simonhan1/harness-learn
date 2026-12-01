@@ -1,0 +1,13 @@
+{
+  "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+  "source_url": "https://arxiv.org/abs/2611.35183",
+  "summary": "arXiv:2611.35183v1 Announce Type: new \nAbstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables are manipulated: (1) whether the applicable doctrine is a rule or a standard, (2) whether the plaintiff or defendant is portrayed more sympathetically, and (3) the location of the accident, which affects the legal outcome under different states' choice-of-law rules. Consistent with our prior work, we find that the LLM adheres to the legally correct outcome, as determined by the experimental design, significantly more often than human judges. In fact, the LLM makes no errors at all.",
+  "tags": [],
+  "category": "tool",
+  "status": "archived",
+  "collected_at": "2026-12-01T16:02:04.321809+08:00",
+  "published_at": null,
+  "ai_analysis": null,
+  "id": "github-20261201-032",
+  "source": "github_hackernews_arxiv_cs_ai"
+}

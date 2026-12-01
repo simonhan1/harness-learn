@@ -1,0 +1,13 @@
+{
+  "title": "ollama/ollama",
+  "source_url": "https://github.com/ollama/ollama",
+  "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+  "tags": [],
+  "category": "tool",
+  "status": "archived",
+  "collected_at": "2026-12-01T16:02:04.321809+08:00",
+  "published_at": null,
+  "ai_analysis": null,
+  "id": "github-20261201-011",
+  "source": "github_hackernews_arxiv_cs_ai"
+}
